@@ -1,0 +1,74 @@
+[
+  {
+    "model_name": "BART",
+    "num_samples": 11334,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  },
+  {
+    "model_name": "Llama3.2-1B",
+    "num_samples": 11334,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  },
+  {
+    "model_name": "T5-Base",
+    "num_samples": 11334,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  },
+  {
+    "model_name": "MoE-Hash-NoLB-MHA",
+    "num_samples": 1000,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  },
+  {
+    "model_name": "MoE-Hash-WithLB-MHA",
+    "num_samples": 1000,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  },
+  {
+    "model_name": "MoE-TopK-NoLB-MHA",
+    "num_samples": 1000,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  },
+  {
+    "model_name": "MoE-TopK-WithLB-GQA",
+    "num_samples": 1000,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  },
+  {
+    "model_name": "MoE-TopK-WithLB-MHA",
+    "num_samples": 1000,
+    "SummaC": {
+      "mean": 0.0,
+      "std": 0.0,
+      "note": "SummaC not installed"
+    }
+  }
+]
